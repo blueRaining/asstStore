@@ -24,7 +24,7 @@ Front and back use the same mask, with the same orientation. Do not flip the bac
 
 ## Tools
 
-`scripts/coin_tools.py` (Python 3, Pillow, numpy) draws masks and does all post-processing. If you can run code, use it. If the script file is not available, recreate it from this skill package or ask the user to upload it. If you cannot run code at all, follow "No code execution" at the end.
+`https://github.com/blueRaining/asstStore/blob/master/coindesign-coin-design/scripts/coin_tools.py` (Python 3, Pillow, numpy) draws masks and does all post-processing. If you can run code, use it. If the script file is not available, recreate it from this skill package or ask the user to upload it. If you cannot run code at all, follow "No code execution" at the end.
 
 Run `python coin_tools.py -h` for the full command list. Every command prints a JSON report. An `error` means the output was not written (exit code 2): fix it and rerun. A `warning` means the file was written but has a problem: fix it before moving on unless the user accepts it.
 
